@@ -1,16 +1,28 @@
 <!DOCTYPE html>
-
 <html>
-
 <head>
+	<title>Accessible Portfolio</title>
 	<link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
 	<!-- the entire body must be written by student -->
-    <script type="text/javascript" src="./script.js">
-</script>
+	<h1 role="heading">My Portfolio</h1>
 
+	<nav role="navigation">
+		<a href="#about">About</a>
+		<a href="#skills">Skills</a>
+	</nav>
+
+	<img role="img" src="https://via.placeholder.com/150" alt="Profile picture">
+
+	<p id="about">I am a Java Full Stack Developer passionate about building accessible and scalable web applications.</p>
+
+	<ul role="list" id="skills">
+		<li role="listitem">Java &amp; Spring Boot</li>
+		<li role="listitem">HTML &amp; CSS</li>
+		<li role="listitem">SQL &amp; Microservices</li>
+	</ul>
+
+	<script type="text/javascript" src="./script.js"></script>
 </body>
-
 </html>
